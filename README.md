@@ -1,14 +1,14 @@
-git --version
+\# Java
 
-git init
 
-git add .
 
-git commit -m "Exercícios de classes, atributos e métodos"
+Estudos e exercícios de Java.
 
-git branch -M main
 
-git remote add origin https://github.com/omtramos/java.git
 
-git push -u origin main
+\## Prof. Nelio Alves – Java COMPLETO: POO + Projetos (Udemy)
+
+\- \[x] 01 – Classes, atributos e métodos
+
+\- \[ ] 02 – Membros estáticos
 
